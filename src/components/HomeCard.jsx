@@ -224,7 +224,7 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="font-cormorant italic font-bold text-[17.5px] sm:text-[19.5px] text-[#80484e] leading-none text-center"
           >
-            with the grace of almighty <br />and heavenly blessings of
+            With the grace of almighty <br />and heavenly blessings of
           </motion.p>
 
           {/* 3. Grandparents Names */}
@@ -292,7 +292,7 @@ export default function HomeCard({ scrollContainerRef }) {
             className="flex flex-col items-center gap-2 sm:gap-2.5 w-full"
           >
             <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] leading-tight text-center">
-              With
+              with
             </p>
             <img
               src={satyamTitleImg}
@@ -301,7 +301,7 @@ export default function HomeCard({ scrollContainerRef }) {
               draggable="false"
             />
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
-              S/O Mrs Roli &amp; Kishan mehrotra
+              S/O Mrs. Roli &amp; Mr. Kishan mehrotra
             </p>
           </motion.div>
 
