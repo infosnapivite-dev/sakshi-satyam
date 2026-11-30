@@ -212,9 +212,9 @@ export default function HomeCard({ scrollContainerRef }) {
               loading="eager"
               fetchPriority="high"
               decoding="sync"
-              className="w-[64px] sm:w-[70px] h-auto object-contain select-none pointer-events-none"
+              className="w-[42px] sm:w-[48px] h-auto object-contain select-none pointer-events-none"
             />
-            <p className="font-cormorant font-bold uppercase text-[13px] sm:text-[14.5px] text-[#80484e] tracking-[0.04em] [word-spacing:-0.08em] leading-tight text-center">
+            <p className="font-cormorant font-bold uppercase text-[9.5px] sm:text-[11px] text-[#80484e] tracking-[0.04em] [word-spacing:-0.08em] leading-tight text-center">
               SHRI GANESHAY NAMAH
             </p>
           </motion.div>
@@ -224,7 +224,7 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="font-cormorant italic font-bold text-[17.5px] sm:text-[19.5px] text-[#80484e] leading-none text-center"
           >
-            with the grace of Almighty <br />and heavenly blessings of
+            with the grace of almighty <br />and heavenly blessings of
           </motion.p>
 
           {/* 3. Grandparents Names */}
@@ -250,7 +250,7 @@ export default function HomeCard({ scrollContainerRef }) {
           {/* 5. Event Climax: Engagement */}
           <motion.h1
             variants={heroTitleVariants}
-            className="font-cormorant font-bold text-[25px] sm:text-[28px] text-[#80484e] tracking-wide leading-none text-center"
+            className="font-cormorant font-bold text-[23px] sm:text-[26px] text-[#80484e] tracking-wide leading-none text-center"
           >
             Engagement
           </motion.h1>
