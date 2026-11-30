@@ -388,10 +388,10 @@ export default function EventCard({ scrollContainerRef }) {
             className="w-full flex items-center justify-center py-0.5"
           >
             <div className="flex items-center justify-center gap-4 max-w-[295px]">
-              
+
               {/* Left Column: 3 Line-Art Icons */}
               <div className="flex flex-col items-center justify-between h-[122px] sm:h-[126px] text-[#80484e]">
-                
+
                 {/* 1. Diya / Sacred Aarti Lamp for Tilak */}
                 <motion.div
                   variants={iconSlideVariants}
@@ -477,7 +477,7 @@ export default function EventCard({ scrollContainerRef }) {
 
               {/* Right Column: Event Titles & Timings */}
               <div className="flex flex-col justify-between text-left h-[126px] sm:h-[132px]">
-                
+
                 {/* 1. Tilak */}
                 <motion.div
                   variants={eventDetailSlideVariants}
@@ -500,7 +500,7 @@ export default function EventCard({ scrollContainerRef }) {
                     ENGAGEMENT
                   </h3>
                   <span className="font-cormorant font-bold text-[15.5px] sm:text-[16.5px] text-[#80484e]">
-                    7:00 pm
+                    7:30 pm
                   </span>
                 </motion.div>
 
@@ -577,9 +577,8 @@ export default function EventCard({ scrollContainerRef }) {
           <motion.div
             variants={taglineVariants}
           >
-            <p className="font-cormorant font-bold text-[22px] sm:text-[24px] text-[#80484e] tracking-wide leading-none">
-              Reflections of our love
-            </p>
+            <p className="font-cormorant font-bold text-[18px] sm:text-[20px] text-[#80484e] tracking-wide leading-none">
+              RSVP <br /> Sharad, shradha & Shreshth keshri            </p>
           </motion.div>
 
         </motion.div>

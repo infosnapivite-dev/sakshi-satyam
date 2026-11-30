@@ -1,8 +1,9 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import logoImg from '../assets/logo.png';
+import ganeshaLogoImg from '../assets/ganesha logo.webp';
 import paperTexture from '../assets/paper-texture.svg';
 import sakshiTitleImg from '../assets/sakshi-title.png';
+import satyamTitleImg from '../assets/satyam-title.png';
 
 // Gentle luxury ease curve (velvety editorial deceleration)
 const luxuryEase = [0.16, 1, 0.3, 1];
@@ -200,27 +201,22 @@ export default function HomeCard({ scrollContainerRef }) {
           className="relative z-10 w-full h-full flex flex-col items-center justify-between py-1 sm:py-2 text-center"
           variants={contentStaggerVariants}
         >
-          {/* 1. Top Rose Gold SS Monogram Logo with 3D Embossed Paper Shadow */}
+          {/* 1. Top Ganesha Logo & Hindi Invocation */}
           <motion.div
             variants={logoVariants}
-            className="shrink-0 flex items-center justify-center"
+            className="shrink-0 flex flex-col items-center justify-center gap-1"
           >
             <img
-              src={logoImg}
-              alt="Sakshi & Satyam Monogram"
+              src={ganeshaLogoImg}
+              alt="Shri Ganeshay Namah"
               loading="eager"
               fetchPriority="high"
               decoding="sync"
-              className="w-[100px] sm:w-[108px] h-auto object-contain select-none pointer-events-none"
-              style={{
-                filter: `
-                  drop-shadow(0px 1.2px 1.8px rgba(55, 22, 16, 0.5))
-                  drop-shadow(1.5px 3.5px 4.5px rgba(78, 36, 25, 0.36))
-                  drop-shadow(3px 7px 9px rgba(98, 48, 34, 0.24))
-                  drop-shadow(4px 11px 15px rgba(115, 58, 40, 0.15))
-                `,
-              }}
+              className="w-[64px] sm:w-[70px] h-auto object-contain select-none pointer-events-none"
             />
+            <p className="font-cormorant font-bold uppercase text-[13px] sm:text-[14.5px] text-[#80484e] tracking-[0.04em] [word-spacing:-0.08em] leading-tight text-center">
+              SHRI GANESHAY NAMAH
+            </p>
           </motion.div>
 
           {/* 2. Blessing Intro Line */}
@@ -228,13 +224,13 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="font-cormorant italic font-bold text-[17.5px] sm:text-[19.5px] text-[#80484e] leading-none text-center"
           >
-            With the blessings of
+            with the grace of Almighty <br />and heavenly blessings of
           </motion.p>
 
           {/* 3. Grandparents Names */}
           <motion.div
             variants={textItemVariants}
-            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[16.5px] sm:text-[18px] text-[#80484e] leading-tight text-center flex flex-col items-center"
+            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center"
           >
             <p className="whitespace-nowrap">LATE SHRI SATISH KR. KESHRI</p>
             <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] my-0.5 sm:my-1 normal-case leading-tight">&amp;</p>
@@ -244,7 +240,7 @@ export default function HomeCard({ scrollContainerRef }) {
           {/* 4. Host Family Request — Strictly 3 Rows */}
           <motion.div
             variants={textItemVariants}
-            className="font-cormorant text-[16.5px] sm:text-[18px] text-[#80484e] leading-[1.32] font-bold text-center flex flex-col items-center"
+            className="font-cormorant text-[14.5px] sm:text-[16px] text-[#80484e] leading-[1.16] font-bold text-center flex flex-col items-center"
           >
             <p className="whitespace-nowrap">together with their loved ones,</p>
             <p className="whitespace-nowrap">the Keshri family requests the honour of</p>
@@ -275,7 +271,7 @@ export default function HomeCard({ scrollContainerRef }) {
             <img
               src={sakshiTitleImg}
               alt="Sakshi"
-              className="w-[108px] sm:w-[116px] h-auto object-contain select-none pointer-events-none drop-shadow-sm mx-auto"
+              className="w-[96px] sm:w-[104px] h-auto object-contain select-none pointer-events-none mx-auto"
               draggable="false"
             />
           </motion.div>
@@ -288,8 +284,24 @@ export default function HomeCard({ scrollContainerRef }) {
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
               (D/o Mrs. Sangeeta &amp; Mr. Shekhar Keshri)
             </p>
+          </motion.div>
+
+          {/* 9. Groom Section */}
+          <motion.div
+            variants={textItemVariants}
+            className="flex flex-col items-center gap-2 sm:gap-2.5 w-full"
+          >
+            <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] leading-tight text-center">
+              With
+            </p>
+            <img
+              src={satyamTitleImg}
+              alt="Satyam"
+              className="w-[96px] sm:w-[104px] h-auto object-contain select-none pointer-events-none mx-auto"
+              draggable="false"
+            />
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
-              (Sister of Shradha &amp; Shreshth Keshri)
+              S/O Mrs Roli &amp; Kishan mehrotra
             </p>
           </motion.div>
 
