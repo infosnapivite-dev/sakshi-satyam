@@ -282,7 +282,7 @@ export default function HomeCard({ scrollContainerRef }) {
             className="flex flex-col items-center gap-1 sm:gap-1.5 w-full"
           >
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
-              (D/o Mrs. Sangeeta &amp; Mr. Shekhar Keshri)
+              (D/O Mrs. Sangeeta &amp; Mr. Shekhar Keshri)
             </p>
           </motion.div>
 
