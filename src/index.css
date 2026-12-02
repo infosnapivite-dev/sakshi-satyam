@@ -1,8 +1,8 @@
 @font-face {
   font-family: 'Wolmer';
   src: url('./assets/fonts/Wolmer.woff') format('woff'),
-       url('./assets/fonts/Wolmer.otf') format('opentype'),
-       url('./assets/fonts/Wolmer.ttf') format('truetype');
+    url('./assets/fonts/Wolmer.otf') format('opentype'),
+    url('./assets/fonts/Wolmer.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -17,8 +17,9 @@
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
   }
-  
-  html, body {
+
+  html,
+  body {
     margin: 0;
     padding: 0;
     width: 100%;
@@ -26,7 +27,7 @@
     height: 100dvh;
     overflow: hidden !important;
     overscroll-behavior: none !important;
-    touch-action: none;
+    touch-action: pan-x pan-y pinch-zoom;
     background-color: #08090d;
     color: #e6e8ec;
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -64,8 +65,9 @@
 }
 
 /* Strict Viewport and Parent Scroll Lock */
-html, body, #root {
+html,
+body,
+#root {
   overscroll-behavior: none !important;
   overscroll-behavior-y: none !important;
 }
-

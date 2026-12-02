@@ -230,7 +230,7 @@ export default function HomeCard({ scrollContainerRef }) {
           {/* 3. Grandparents Names */}
           <motion.div
             variants={textItemVariants}
-            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center"
+            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center gap-1 sm:gap-1.5"
           >
             <p className="whitespace-nowrap">LATE SHRI SATISH KR. KESHRI</p>
             <p className="whitespace-nowrap">SMT. RITA KESHRI</p>

@@ -33,7 +33,7 @@ export default function App() {
     if (!audio) return;
     audio.muted = isMuted;
     if (audio.paused) {
-      audio.play().catch(() => {});
+      audio.play().catch(() => { });
     }
   };
 
@@ -46,7 +46,7 @@ export default function App() {
     if (audio) {
       audio.muted = nextMuted;
       if (!nextMuted && audio.paused) {
-        audio.play().catch(() => {});
+        audio.play().catch(() => { });
       }
     }
   };
@@ -61,7 +61,7 @@ export default function App() {
       wrapper: container,
       content: content,
       smoothWheel: true,
-      syncTouch: true,
+      syncTouch: false,
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: 'vertical',
@@ -185,7 +185,7 @@ export default function App() {
           className="inner-app-scroll relative w-full h-full bg-[#e4b19e] select-none"
           style={{
             overflowY: isScrollable ? 'auto' : 'hidden',
-            touchAction: isScrollable ? 'pan-y' : 'none',
+            touchAction: isScrollable ? 'pan-x pan-y pinch-zoom' : 'pinch-zoom',
           }}
         >
           {/* Unified Content Wrapper for Lenis Smooth Scroll Engine */}
@@ -232,9 +232,9 @@ export default function App() {
                   animate={
                     isScrollable
                       ? {
-                          opacity: 1,
-                          y: [0, -3.5, 0],
-                        }
+                        opacity: 1,
+                        y: [0, -3.5, 0],
+                      }
                       : { opacity: 0, y: 8 }
                   }
                   transition={{
