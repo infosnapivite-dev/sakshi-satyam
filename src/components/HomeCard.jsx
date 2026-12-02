@@ -4,6 +4,7 @@ import ganeshaLogoImg from '../assets/ganesha logo.webp';
 import paperTexture from '../assets/paper-texture.svg';
 import sakshiTitleImg from '../assets/sakshi-title.png';
 import satyamTitleImg from '../assets/satyam-title.png';
+import kalashImg from '../assets/kalash.webp';
 
 // Gentle luxury ease curve (velvety editorial deceleration)
 const luxuryEase = [0.16, 1, 0.3, 1];
@@ -230,9 +231,15 @@ export default function HomeCard({ scrollContainerRef }) {
           {/* 3. Grandparents Names */}
           <motion.div
             variants={textItemVariants}
-            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center gap-1 sm:gap-1.5"
+            className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center gap-1 sm:gap-1.5 -mt-3 sm:-mt-3.5 -mb-4 sm:-mb-5"
           >
             <p className="whitespace-nowrap">LATE SHRI SATISH KR. KESHRI</p>
+            <img
+              src={kalashImg}
+              alt="Kalash"
+              className="w-8 h-8 sm:w-9 sm:h-9 object-contain select-none pointer-events-none"
+              draggable="false"
+            />
             <p className="whitespace-nowrap">SMT. RITA KESHRI</p>
           </motion.div>
 
@@ -281,7 +288,7 @@ export default function HomeCard({ scrollContainerRef }) {
             className="flex flex-col items-center gap-1 sm:gap-1.5 w-full"
           >
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
-              (D/O Mrs. Sangeeta &amp; Mr. Shekhar Keshri)
+              D/O Mrs. Sangeeta &amp; Mr. Shekhar Keshri
             </p>
           </motion.div>
 
@@ -290,7 +297,7 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="flex flex-col items-center gap-2 sm:gap-2.5 w-full"
           >
-            <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] leading-tight text-center">
+            <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] leading-tight text-center -mt-3 sm:-mt-3.5">
               with
             </p>
             <img
@@ -300,7 +307,7 @@ export default function HomeCard({ scrollContainerRef }) {
               draggable="false"
             />
             <p className="font-cormorant text-[16px] sm:text-[17.5px] font-bold text-[#80484e] leading-tight text-center whitespace-nowrap">
-              S/O Mrs. Roli &amp; Mr. Kishan mehrotra
+              S/O Mrs. Roli &amp; Mr. Kishan Mehrotra
             </p>
           </motion.div>
 

@@ -578,7 +578,7 @@ export default function EventCard({ scrollContainerRef }) {
             variants={taglineVariants}
           >
             <p className="font-cormorant font-bold text-[18px] sm:text-[20px] text-[#80484e] tracking-wide leading-none">
-              RSVP <br /> Sharad, Shradha & Shreshth keshri            </p>
+              RSVP <br /> Sharad, Shradha & Shreshth KESHRI</p>
           </motion.div>
 
         </motion.div>
