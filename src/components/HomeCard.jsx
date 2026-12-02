@@ -233,7 +233,6 @@ export default function HomeCard({ scrollContainerRef }) {
             className="font-cormorant font-bold uppercase tracking-[0.04em] text-[15.5px] sm:text-[17px] text-[#80484e] leading-tight text-center flex flex-col items-center"
           >
             <p className="whitespace-nowrap">LATE SHRI SATISH KR. KESHRI</p>
-            <p className="font-cormorant italic font-bold text-[16px] sm:text-[17.5px] text-[#80484e] my-0.5 sm:my-1 normal-case leading-tight">&amp;</p>
             <p className="whitespace-nowrap">SMT. RITA KESHRI</p>
           </motion.div>
 
@@ -242,7 +241,7 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="font-cormorant text-[14.5px] sm:text-[16px] text-[#80484e] leading-[1.16] font-bold text-center flex flex-col items-center"
           >
-            <p className="whitespace-nowrap">together with their loved ones,</p>
+            <p className="whitespace-nowrap">together with her loved ones,</p>
             <p className="whitespace-nowrap">the Keshri family requests the honour of</p>
             <p className="whitespace-nowrap">your presence at the</p>
           </motion.div>
@@ -260,7 +259,7 @@ export default function HomeCard({ scrollContainerRef }) {
             variants={textItemVariants}
             className="font-cormorant italic font-bold text-[16.5px] sm:text-[18px] text-[#80484e] leading-none text-center"
           >
-            of their beloved granddaughter
+            of her beloved granddaughter
           </motion.p>
 
           {/* 7. Bride Name: SAKSHI with connected SH ligature matching Reference */}

@@ -6,6 +6,7 @@ import OpeningAnimation from './components/OpeningAnimation';
 import HomeCard from './components/HomeCard';
 import EventCard from './components/EventCard';
 import bgImage from './assets/background.webp';
+import musicSrc from './assets/music.mp3';
 import './styles/iphone-mockup.css';
 
 /**
@@ -22,7 +23,33 @@ export default function App() {
   const backgroundPageRef = useRef(null);
   const eventPageRef = useRef(null);
   const lenisRef = useRef(null);
+  const audioRef = useRef(null);
   const [isScrollable, setIsScrollable] = useState(false);
+  const [isMuted, setIsMuted] = useState(false);
+
+  // Start background music synchronously on user click (iOS Safari safe)
+  const startMusic = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.muted = isMuted;
+    if (audio.paused) {
+      audio.play().catch(() => {});
+    }
+  };
+
+  // Toggle mute/unmute from top-right volume button
+  const toggleMute = (e) => {
+    e.stopPropagation();
+    const nextMuted = !isMuted;
+    setIsMuted(nextMuted);
+    const audio = audioRef.current;
+    if (audio) {
+      audio.muted = nextMuted;
+      if (!nextMuted && audio.paused) {
+        audio.play().catch(() => {});
+      }
+    }
+  };
 
   // Initialize Lenis Smooth Scroll Engine
   useEffect(() => {
@@ -111,6 +138,48 @@ export default function App() {
   return (
     <div className="desktop-viewport-container">
       <IPhoneFrame>
+        {/* Background Music */}
+        <audio ref={audioRef} src={musicSrc} loop preload="auto" playsInline />
+
+        {/* Top-Right Volume Toggle */}
+        <button
+          type="button"
+          onClick={toggleMute}
+          aria-label={isMuted ? 'Unmute background music' : 'Mute background music'}
+          title={isMuted ? 'Unmute music' : 'Mute music'}
+          className="absolute top-4 right-4 z-50 w-9 h-9 flex items-center justify-center rounded-full bg-[#fbf6f0]/85 hover:bg-[#fbf6f0] backdrop-blur-md border border-[#80484e]/20 shadow-[0_3px_12px_rgba(102,48,55,0.14)] text-[#80484e] hover:text-[#52252a] cursor-pointer transition-all duration-200 active:scale-95 select-none"
+        >
+          {isMuted ? (
+            <svg
+              className="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <line x1="23" y1="9" x2="17" y2="15" />
+              <line x1="17" y1="9" x2="23" y2="15" />
+            </svg>
+          ) : (
+            <svg
+              className="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            </svg>
+          )}
+        </button>
+
         <main
           ref={scrollContainerRef}
           className="inner-app-scroll relative w-full h-full bg-[#e4b19e] select-none"
@@ -123,7 +192,7 @@ export default function App() {
           <div ref={contentWrapperRef} className="flex flex-col relative w-full min-h-full">
             {/* Page 1: Opening Animation Video View */}
             <div className="relative w-full h-full min-h-full shrink-0 basis-full overflow-hidden bg-[#e4b19e]">
-              <OpeningAnimation onEnded={handleVideoEnded} />
+              <OpeningAnimation onEnded={handleVideoEnded} onStart={startMusic} />
             </div>
 
             {/* Page 2: Home Page (Background + Sakshi's Family Invitation Card) */}

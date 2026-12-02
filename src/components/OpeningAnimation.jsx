@@ -112,7 +112,7 @@ const sealVariants = {
  * - Seamlessly transitions into playing the opening animation video
  * - Freezes on final frame upon completion and triggers onEnded()
  */
-export default function OpeningAnimation({ onEnded }) {
+export default function OpeningAnimation({ onEnded, onStart }) {
   const videoRef = useRef(null);
   const [isBreaking, setIsBreaking] = useState(false);
   const [isSealRemoved, setIsSealRemoved] = useState(false);
@@ -133,6 +133,7 @@ export default function OpeningAnimation({ onEnded }) {
 
     setIsBreaking(true);
     playWaxCrackSound();
+    onStart?.();
 
     // CRITICAL FOR IOS: Call play() synchronously inside the user touch/click event handler.
     // iOS Safari revokes media playback permissions if play() is deferred into a setTimeout callback!
